@@ -1,0 +1,41 @@
+# Tarkov Ammo Chart
+
+> Tarkov Ammo Chart is a free, open-source desktop app for Windows, macOS and Linux that plots every Escape from Tarkov round by penetration and damage against the six armor classes, compares two rounds side by side and tells you whether a trader barter beats buying the ammo on the flea market.
+
+Tarkov Ammo Chart is an interactive ammo and armor reference for Escape from Tarkov. The main chart places every round by penetration (right) and damage (up), with dashed lines for armor classes 1 to 6; as a rule of thumb, a round goes through a class reliably when its penetration is above ten times the class number. Filter by caliber, hover a round for its numbers, or click it for armor damage, fragmentation, speed, price and where to get it. Caliber tables score each round from 0 to 3 against each class. Compare shows two rounds side by side with a simplified shots-to-kill estimate. The Armor view lists, for each class, the cheapest common rounds that go through it. Barters prices trader barters at today's flea market values against buying the same rounds.
+
+It never touches the game. Ammo stats, barters and prices come from the community API at tarkov.dev for PvP or PvE.
+
+## Key facts
+
+- Price: free, no ads, no paid tier, no account, no telemetry
+- License: MIT (open source)
+- Platforms: Windows 10 / 11, macOS 12+ (Apple Silicon and Intel), Linux (AppImage, .deb); optional always-on-top window
+- Modes: PvP and PvE
+- Data: tarkov.dev (ammo stats, barters, prices), cached offline
+- Models: effectiveness 0–3 and shots-to-kill are simplified estimates (thorax, fresh armor, no misses)
+- Version: 1.0.0
+- Not affiliated with or endorsed by Battlestate Games. Escape from Tarkov is a trademark of Battlestate Games Limited. Not affiliated with tarkov.dev.
+
+## Features
+
+- Penetration × damage chart with armor class bands and caliber filter
+- Caliber tables with effectiveness against classes 1–6
+- Compare two rounds with shots-to-kill per class
+- Armor class guide
+- Barter or buy calculator for your trader loyalty levels
+- PNG and CSV export
+
+## Common questions
+
+- What is the best ammo in Tarkov? — It depends on caliber, expected armor and budget; filter the chart by caliber and compare the rounds you can afford.
+- What penetration do I need for class 4 armor? — As a rule of thumb, above 40 at full durability; damaged armor lets lower penetration through.
+- Are the numbers up to date? — The app loads current values from tarkov.dev for the selected game mode.
+- Does it work for Tarkov PvE? — Yes; pick PvE in Settings.
+- Can I get banned for using it? — It doesn't touch the game; it is a reference in a separate window.
+
+## Links
+
+- [README](https://github.com/MiddleGiraffe/tarkov-ammo-chart#readme): full description, how to read the chart, FAQ
+- [Download](https://github.com/MiddleGiraffe/tarkov-ammo-chart/releases/latest): Windows installer, macOS DMG, Linux AppImage, SHA-256 checksums
+- [Changelog](https://github.com/MiddleGiraffe/tarkov-ammo-chart/blob/main/CHANGELOG.md)
