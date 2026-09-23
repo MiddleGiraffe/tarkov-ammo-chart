@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="t">
+  <title id="t">Tarkov Ammo Chart logo</title>
+  <rect width="256" height="256" rx="48" fill="#0f1215"/>
+  <path d="M60 196V60M60 196h136" stroke="#323a41" stroke-width="12" stroke-linecap="round"/>
+  <rect x="96" y="92" width="26" height="80" rx="13" fill="#9aa5ae"/>
+  <rect x="140" y="64" width="26" height="108" rx="13" fill="#4fd1ff"/>
+</svg>
