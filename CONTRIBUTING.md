@@ -31,7 +31,6 @@ npm run tauri dev
 - **Effectiveness or shots-to-kill model**: explain the formula, link a source (patch notes, a published test) and show before / after for five rounds.
 - **Data**: ammo stats, barters and prices come from tarkov.dev; fix them there and add a local override here only while the fix is pending, with the game version.
 - **Chart**: keep one accent; selection and highlights use the accent, everything else stays grey.
-- **UI** changes follow `design/DESIGN.md`: Big Shoulders Display for headlines and numbers, Hanken Grotesk for the UI, near-black surfaces with one cyan accent `#4fd1ff`, 12 px radii, no gradients, no emoji in the UI. Re-render the screenshots with `python design/render.py .`
 - No new network requests without discussion. Automatic requests are only game data and prices from tarkov.dev and the update check.
 - Update `CHANGELOG.md` under **Unreleased**.
 
