@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.0.4 — 10 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Penetration table handles the current patch data
+- Favorites survive a data refresh
+
 ## [1.0.3] - 2026-12-09
 
 ### Added
