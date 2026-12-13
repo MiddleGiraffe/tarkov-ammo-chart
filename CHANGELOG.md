@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.0.5 — 13 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Penetration table covers the current ammo pool
+- Favorites survive a data refresh
+
 ## 1.0.4 — 10 December 2026
 
 A maintenance release.
